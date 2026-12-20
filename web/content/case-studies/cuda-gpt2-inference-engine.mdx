@@ -1,0 +1,53 @@
+## Overview
+
+For ECE 408, my parallel programming class at UIUC, my team of three built the code
+that runs GPT-2 on an NVIDIA GPU, then spent the semester making it faster. It's
+based on Andrej Karpathy's [llm.c](https://github.com/karpathy/llm.c). I wrote our
+first matrix multiply, softmax, and main attention kernels, then led integration,
+testing, and profiling.
+
+## Finding the real bottleneck
+
+Generating text has two phases. Reading the prompt takes a lot of math, while
+writing each new token mostly means waiting on memory. Profiling showed our GPU was
+spending its time loading nearly 500 MB of model weights for every new token.
+
+<Callout>
+  Making the math faster wouldn't have fixed generation. We had to change how the weights were read.
+</Callout>
+
+## What made it faster
+
+KV caching stopped us from redoing old work, and a separate path for single tokens
+read the weights much faster. Together they took generation from about 16 to 479
+tokens per second, a 29x speedup. FlashAttention and the GPU's Tensor Cores sped up
+reading the prompt by 3.9x.
+
+## Fast but wrong
+
+Our first Tensor Core version was fast, but small rounding errors built up until it
+failed our tests. We switched to a method that splits each number into two parts,
+which kept most of the speed and nearly all of the accuracy.
+
+## Who did what
+
+Raghu Datla and Aadi Kenchammana built the other kernels and several of the
+optimizations. I used Claude to help write the later optimized kernels, including
+FlashAttention, the KV cache, and the final matrix multiply.
+
+## Takeaways
+
+I started this project with no ML background, which just made me work harder to
+understand the new material. Learning the transformer architecture early on mattered
+most, but it really clicked when I opened our runs in Nsight Systems and Nsight
+Compute. I could see the layers run one after another and think, "oh, this is what
+our code is actually doing."
+
+The most frustrating part was the queue on Delta, the supercomputer we ran on. We'd
+wait days for a profiling run, only to find out that a kernel was wrong and the
+results were useless.
+
+I also learned that AI can write really good code, but knowing what that code is
+doing is sometimes more important than the code itself. Claude will do what I ask,
+but that only helps if what I'm asking for is right. I had to keep checking whether
+the results backed it up, and whether a path was worth it with the time we had left.

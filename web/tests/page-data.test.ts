@@ -22,6 +22,9 @@ const expectedBranches = [
     slugs: [
       "cisco-agentic-runbook-creator",
       "repoframe",
+      "xr-rehab-startup",
+      "nsel-inventory-system",
+      "cuda-gpt2-inference-engine",
       "nucurrent-inventory-system",
     ],
   },
@@ -49,7 +52,7 @@ describe("page data projections", () => {
         slugs: projects.map(({ slug }) => slug),
       })),
     ).toEqual(expectedBranches);
-    expect(home.projectTree.projectCount).toBe(10);
+    expect(home.projectTree.projectCount).toBe(13);
     expect(
       home.projectTree.branches
         .flatMap(({ projects }) => projects)
@@ -125,13 +128,6 @@ describe("page data projections", () => {
         kind: "email",
         label: "Email",
         href: "mailto:lakshya6@illinois.edu",
-      },
-      // The one link that stays on this site. Its file is checked separately by
-      // `validate-portfolio-content.ts`, which fails if the PDF is missing.
-      {
-        kind: "resume",
-        label: "Resume",
-        href: "/lakshya-agarwal-resume.pdf",
       },
     ]);
   });

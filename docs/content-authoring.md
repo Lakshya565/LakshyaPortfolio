@@ -34,8 +34,8 @@ Development validation permits known drafts and placeholders so later phases can
 `publication: "published"` means a record is eligible for the site's public
 queries. It does not mean the content is approved for deployment. The separate
 `contentStatus` and asset `placeholder` flags keep unfinished records behind the
-release gate. All ten intended launch records are available to local queries;
-all ten have reviewed copy.
+release gate. All thirteen project records are available to local queries;
+all thirteen have reviewed copy.
 
 Run:
 
@@ -158,20 +158,13 @@ and location metadata from final raster media during the publication phase.
 
 ## Contact links
 
-GitHub, LinkedIn, email, and the resume use typed published records. External
+GitHub, LinkedIn, and email use typed published records. External
 profiles must use HTTPS; email must use `mailto:`. If a value becomes uncertain,
 replace it with the typed pending variant and `href: null` rather than inventing
 a URL. Release validation rejects pending entries.
 
-**The resume is the exception to "links point off the site."** Its `href` is a
-site-relative path, and the schema constrains it to a PDF at the root of
-`public/` — a bare `/something` could point the link at a route, and a nested
-path would put the file where the file check is not looking.
-`validate-portfolio-content.ts` fails the build when the named file is missing,
-because a resume link that 404s is worse than no resume link. Replace the
-document by overwriting `web/public/lakshya-agarwal-resume.pdf`; the filename is
-stable on purpose so a link already handed out keeps resolving to the current
-version.
+**There is no resume on the site, on purpose.** It was removed on 2026-12-19 so
+it does not have to be kept current here.
 
 One list feeds three places — the header nav, the home hero, and the footer — so
 adding an entry adds it everywhere.

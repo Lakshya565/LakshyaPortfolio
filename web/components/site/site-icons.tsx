@@ -91,16 +91,6 @@ export const socialIcons: Partial<
       <path d="M2.4 6.2A2.7 2.7 0 0 1 5.1 4h13.8a2.7 2.7 0 0 1 2.7 2.2L12 11.6 2.4 6.2Zm-.4 2.3v9.3A2.5 2.5 0 0 0 4.5 20h15a2.5 2.5 0 0 0 2.5-2.2V8.5l-9.5 5.4a1 1 0 0 1-1 0L2 8.5Z" />
     </Icon>
   ),
-  resume: (
-    <Icon label="resume">
-      {/* One path, `evenodd`, so the ruled lines and the folded corner are real
-          holes and stay transparent whatever the button is filled with. */}
-      <path
-        d="M6 2h7.2L19 7.8V21a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1V3a1 1 0 0 1 1-1Zm7.6 1.4v4.2h4.2l-4.2-4.2ZM8 9h4v1.6H8V9Zm0 3.6h8v1.6H8v-1.6Zm0 3.6h8v1.6H8v-1.6Z"
-        fillRule="evenodd"
-      />
-    </Icon>
-  ),
 };
 
 /**

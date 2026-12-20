@@ -448,7 +448,7 @@ describe("portfolio content validation", () => {
     const draftOnlyContent = { projects: [draftProject] };
 
     expect(getPublishedProjects(draftOnlyContent)).toEqual([]);
-    expect(getPublishedProjects(portfolioContent)).toHaveLength(10);
+    expect(getPublishedProjects(portfolioContent)).toHaveLength(13);
   });
 });
 

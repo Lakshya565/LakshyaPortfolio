@@ -25,12 +25,6 @@ const heroNoScriptCss =
 
 export default function Home() {
   const data = getHomePageData();
-  /* Resume first. It is the thing a visitor is most likely to have come for,
-     and it used to be the fourth of four identical underlined links. */
-  const heroLinks = [
-    ...data.socialLinks.filter((link) => link.kind === "resume"),
-    ...data.socialLinks.filter((link) => link.kind !== "resume"),
-  ];
 
   return (
     <main id="main-content" tabIndex={-1}>
@@ -51,7 +45,7 @@ export default function Home() {
             <HeroName name={data.profile.name} />
 
             <div className="hero-actions">
-              {heroLinks.map((link) => (
+              {data.socialLinks.map((link) => (
                 <HeroLinkButton key={link.kind} link={link} />
               ))}
             </div>

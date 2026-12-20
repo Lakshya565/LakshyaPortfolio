@@ -23,8 +23,7 @@ full MDX policy — see [`content-authoring.md`](content-authoring.md).
 | Your name, anywhere | `web/content/site.ts` → `siteProfile.name` |
 | The hero sentence under your name | `web/content/site.ts` → `siteProfile.headline` |
 | The hero paragraph | `web/content/site.ts` → `siteProfile.shortIntro` |
-| GitHub / LinkedIn / Email / Resume links | `web/content/site.ts` → `socialLinks` |
-| The resume PDF itself | `web/public/lakshya-agarwal-resume.pdf` |
+| GitHub / LinkedIn / Email links | `web/content/site.ts` → `socialLinks` |
 | A project card's title, blurb, tech, metrics | `web/content/projects.ts` |
 | A case study's body | `web/content/case-studies/<slug>.mdx` |
 | The About page | `web/content/about.ts` → `aboutIntro`, `aboutPanels` |
@@ -62,13 +61,6 @@ Each link is either `published` (has an `href`) or `pending` (has `href: null`
 and a `requestedInput` describing what is still needed). Pending links are not
 rendered at all, and they fail a release build rather than a development one.
 
-**The resume is the one link whose `href` is a path rather than a URL**, because
-the PDF is served from this site. To swap the document, replace
-`web/public/lakshya-agarwal-resume.pdf` and commit — the filename is deliberately
-stable and unversioned so a link someone already has keeps resolving to the
-current document. `validate-portfolio-content.ts` fails the build if that file
-goes missing, so you cannot ship a resume link that 404s.
-
 ### `web/lib/metadata/site-metadata.ts`
 
 - `siteName` — the browser tab, the social card, the `og:title`
@@ -99,7 +91,7 @@ Copy comes from two places, and it is worth knowing which is which.
 Lakshya Agarwal                      ← siteProfile.name
 I make computers do useful things…   ← siteProfile.headline
 I am a Computer Engineering student… ← siteProfile.shortIntro
-GitHub · LinkedIn · Email · Resume   ← socialLinks
+GitHub · LinkedIn · Email            ← socialLinks
 ```
 
 **Hardcoded in `web/app/page.tsx`:**

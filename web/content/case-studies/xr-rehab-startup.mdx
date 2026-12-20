@@ -1,0 +1,50 @@
+## Overview
+
+Through CUBE Consulting, I led the machine learning track for a confidential XR
+rehab startup. We built a prototype that looks at a patient's past sessions and
+suggests whether the next one should get easier, get harder, or stay the same. I
+planned the work, set the technical direction, and reviewed what the team built.
+
+<Callout>
+  The model only suggests. A clinician can accept, change, or reject every recommendation.
+</Callout>
+
+## The pivot
+
+The original plan depended on real patient data. When it became clear that it
+wouldn't arrive in time, I moved the team to a new plan: build our own realistic
+data, then train on that. We looked at seven public rehab datasets, but none
+followed a patient across sessions, so we used three of them to make our
+fictional patients more believable.
+
+## How it works
+
+We simulated 2,500 patients, each with a condition, a care plan, and a history of
+sessions. The team turned those sessions into clean training data, then compared
+simple baselines, a tree model, and a neural network that reads both past
+sessions and the current one.
+
+About 82% of the time, the right answer was to keep the difficulty the same. A
+model could look accurate by never changing anything, so we used a score that
+counts all three outcomes equally.
+
+## Results and handoff
+
+The neural network won with a macro F1 of 0.92. We finished with a data
+generator, a preprocessing pipeline, a trained model, and a demo that ends with
+the clinician's decision. It learned from rules we wrote, so it needs real data
+and clinician decisions before anyone uses it in a clinic.
+
+## The team
+
+I led four consultants on this project: Tvisha Mishra, Aanya Shah, Diya
+Deshpande, and Krish Vatsa.
+
+## Takeaways
+
+Some of my team was new to ML, so the first challenge was getting everyone to the
+same baseline so all four could contribute equally. The most important decision I
+made was the pivot, which meant planning a new project and finishing it in about a
+month. Our backup plan came pretty late, though. Next time I lead a project, I'll
+find out early whether communication or data could become a problem, and have a
+backup ready from the start.

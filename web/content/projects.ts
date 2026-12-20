@@ -137,6 +137,174 @@ export const projects = [
     ],
   },
   {
+    slug: "xr-rehab-startup",
+    title: "Confidential XR Rehab Startup",
+    category: "AI Systems",
+    shortDescription:
+      "As a CUBE senior consultant, I led four consultants building an ML prototype for a confidential XR rehab startup, and pivoted us to synthetic data when real data couldn't arrive in time.",
+    role: "Senior Consultant and ML Lead",
+    startDate: "2026-08",
+    endDate: "2026-12",
+    technologies: ["Python", "PyTorch", "scikit-learn", "Pandas", "LightGBM", "SHAP"],
+    workMode: "software",
+    publication: "published",
+    contentStatus: "reviewed",
+    displayOrder: 22,
+    links: [
+      {
+        kind: "live",
+        label: "About CUBE Consulting",
+        href: "https://www.cubeconsulting.org/",
+      },
+    ],
+    metrics: [
+      {
+        label: "Consultants led",
+        value: "4",
+        context: "I planned the work, set the technical direction, and reviewed what the team built.",
+      },
+      {
+        label: "Fictional patients",
+        value: "2,500",
+        context: "Simulated session by session, because real patient data couldn't arrive in time.",
+      },
+      {
+        label: "Macro F1",
+        value: "0.92",
+        context: "On held-out fictional patients, against 0.84 for gradient-boosted trees.",
+      },
+    ],
+    // The client is confidential: its name must not appear in filenames, alt
+    // text, or captions here.
+    assets: [
+      {
+        kind: "hero",
+        path: "/media/projects/xr-rehab-startup/professional-photo-of-the-consulting-team.webp",
+        alt: "Ten consultants in suits standing in a row in front of the steps of a brick campus building with orange and blue columns",
+        caption:
+          "My CUBE Consulting team. The client is confidential, so I can't share their name or show you the product.",
+        width: 1206,
+        height: 804,
+        placeholder: false,
+      },
+      {
+        kind: "gallery",
+        path: "/media/projects/xr-rehab-startup/funny-photo-of-the-consulting-team.webp",
+        alt: "Eleven consultants in suits on the same steps, striking a dramatic group pose with their arms thrown out",
+        caption: "And the same team being a lot less professional.",
+        width: 1206,
+        height: 804,
+        placeholder: false,
+      },
+    ],
+    videos: [],
+  },
+  {
+    slug: "nsel-inventory-system",
+    title: "NSEL Inventory System",
+    category: "Full-stack Software",
+    shortDescription:
+      "I built an inventory and booking system to replace a giant spreadsheet and a paid rental platform for UIUC's Newmark Structural Engineering Laboratory, now running on 589 real items.",
+    role: "Lead Developer, URSA Undergraduate Researcher",
+    startDate: "2026-09",
+    endDate: "2026-12",
+    technologies: ["React", "TypeScript", "FastAPI", "Python", "PostgreSQL"],
+    workMode: "software",
+    publication: "published",
+    contentStatus: "reviewed",
+    displayOrder: 24,
+    links: [],
+    metrics: [
+      {
+        label: "Real items",
+        value: "589",
+        context: "The lab's own inventory, live on university hosting.",
+      },
+      {
+        label: "Subscription avoided",
+        value: "~$200/yr",
+        context: "Estimated cost of the paid rental platform it was built to replace.",
+      },
+    ],
+    // Every screenshot is the local app on synthetic data, never the lab's real
+    // inventory.
+    assets: [
+      {
+        kind: "hero",
+        path: "/media/projects/nsel-inventory-system/booking-calendar.webp",
+        alt: "The booking screen: a weekly calendar with booked hours hatched in red and the renter's chosen hours filled in orange",
+        caption: "Booking equipment by the hour. The hatched hours are already taken.",
+        width: 1800,
+        height: 1125,
+        placeholder: false,
+      },
+      {
+        kind: "gallery",
+        path: "/media/projects/nsel-inventory-system/ursa-symposium-poster.webp",
+        alt: "Three teammates standing on either side of their NSEL inventory system poster on an easel, one of them holding a barcode scanner",
+        caption: "The three of us with our poster at the URSA Symposium!",
+        width: 864,
+        height: 1060,
+        placeholder: false,
+      },
+      {
+        kind: "screenshot",
+        path: "/media/projects/nsel-inventory-system/admin-dashboard.webp",
+        alt: "The lab staff dashboard, with counts of requests to review and items due for service above a table of recent activity",
+        caption: "The lab staff's view. All of this is fake test data!",
+        width: 1800,
+        height: 1125,
+        placeholder: false,
+      },
+      {
+        kind: "screenshot",
+        path: "/media/projects/nsel-inventory-system/catalog-search.webp",
+        alt: "The equipment catalog searched for camera, listing matching items with their tags, availability, and an add to checkout button",
+        caption: "Searching the catalog for a camera.",
+        width: 1800,
+        height: 1125,
+        placeholder: false,
+      },
+    ],
+    videos: [],
+  },
+  {
+    slug: "cuda-gpt2-inference-engine",
+    title: "CUDA GPT-2 Inference Engine",
+    category: "AI Systems",
+    shortDescription:
+      "On a three-person team, I built a GPT-2 (124M) inference engine in CUDA and C++ with 12 custom GPU kernels, based on Karpathy's llm.c.",
+    role: "GPU Programmer and Integration Lead",
+    startDate: "2026-09",
+    endDate: "2026-12",
+    technologies: ["CUDA", "C++", "Nsight Systems", "Nsight Compute", "Slurm"],
+    workMode: "software",
+    publication: "published",
+    contentStatus: "reviewed",
+    displayOrder: 26,
+    links: [],
+    metrics: [
+      {
+        label: "Token generation",
+        value: "29x faster",
+        context: "From KV caching and a custom decode kernel, on an NVIDIA A40.",
+      },
+      {
+        label: "Forward pass",
+        value: "13.2x faster",
+        context: "Our final build against our first working version.",
+      },
+      {
+        label: "Team size",
+        value: "3",
+        context: "The final project for ECE 408 at UIUC.",
+      },
+    ],
+    // No photos on purpose: the course does not allow sharing project material.
+    assets: [],
+    videos: [],
+  },
+  {
     slug: "nucurrent-inventory-system",
     title: "NuCurrent Inventory Platform",
     category: "Full-stack Software",

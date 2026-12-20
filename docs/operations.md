@@ -22,18 +22,15 @@ authoritative copy; other docs point here rather than restating them.
   new content — the "never fabricate" rule above still governs them, and
   customer identifiers, internal diagrams, logs and credentials remain out of
   scope for anything added in future.
-- **The software resume is published**, at `web/public/lakshya-agarwal-resume.pdf`
-  (reversed on 2026-08-17 at Lakshya's explicit request; it was previously banned
-  outright). Replace it by overwriting that file and committing — the filename is
-  stable on purpose so links already handed out keep resolving. The
-  **hardware/embedded** resume, the LinkedIn PDF, and any other private document
-  remain editorial source only and must never be copied into `public/`, linked,
-  routed, added to navigation, or emitted in metadata or sitemap output.
+- **No resume is published**, at Lakshya's request on 2026-12-19: keeping a copy
+  current here was not worth it. Resumes, the LinkedIn PDF, and any other private
+  document must never be copied into `public/`, linked, routed, added to
+  navigation, or emitted in metadata or sitemap output.
 - Relationship wording stays public and indirect ("people I care about"). Do not
   name or depict Lakshya's girlfriend without new approval.
 - Copied character artwork is excluded. **Kirby is the one exception**, and it was
   explicitly authorized.
-- The Software / Hybrid / Hardware colours and the ten-project branch membership
+- The Software / Hybrid / Hardware colours and the thirteen-project branch membership
   are locked product semantics.
 
 ## Open before publication
@@ -45,8 +42,6 @@ the originals if the full audit trail is ever wanted.
 - Ownership or permission for the linked repositories, the SmartLift demo, and
   the SmartLift report.
 - A final confidentiality and personal-data review once all content is rendered.
-  The published resume carries a phone number and home city; decide deliberately
-  whether the public copy should.
 - Ownership and licensing review for any media added later. Intentional absence
   beats a generic stand-in.
 - Repeat accessibility, performance, image, and confidentiality review against

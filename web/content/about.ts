@@ -201,7 +201,7 @@ export const aboutPanels = [
   {
     rail: "now",
     title: "What I'm up to",
-    body: "At UIUC studying Computer Engineering, with an expected May 2029 graduation (or May 2028, if I can get my degree done early!), and minoring in Hoeft Technology & Management and most likely Math! Most recently I interned at Cisco as a Software Engineer on the Industrial IoT team. ",
+    body: "At UIUC studying Computer Engineering, with an expected May 2029 graduation (or May 2028, if I can get my degree done early!), and minoring in Hoeft Technology & Management and most likely Math! In summer 2026, I interned at Cisco as a Software Engineer on the Industrial IoT team. Since then, I've led the ML team for a confidential XR rehab startup through CUBE Consulting, built an inventory system for a structural engineering lab through URSA, and sped up a GPT-2 inference engine in CUDA.",
     displayOrder: 10,
   },
   {
@@ -213,7 +213,7 @@ export const aboutPanels = [
   {
     rail: "now",
     title: "Currently obsessed with",
-    body: "How AI can be used productively in the real world, and how different LLM and agentic concepts are applied to real workflows. Also, keeping up with the latest new tech and models, and making my own informed decisions about them instead of just following the hype.",
+    body: "GPU programming, and what it really takes to make an AI model run fast. Also, how AI can be used productively in the real world, and how different LLM and agentic concepts are applied to real workflows. I like keeping up with the latest new tech and models, and making my own informed decisions about them instead of just following the hype.",
     displayOrder: 20,
   },
   {
@@ -231,7 +231,7 @@ export const aboutPanels = [
   {
     rail: "work",
     title: "What I am exploring",
-    body: "I am especially interested in intelligent IoT, human-centered technology, and AI systems whose behavior can be inspected and evaluated. The common thread is building across boundaries while keeping the result understandable to the people who use and maintain it. Beyond that, I'm always looking for the next productive, but fun opportunity! If I'm not interested in the work I'm doing, I'll end up looking for the next challenge that excites me.",
+    body: "I am especially interested in GPU programming, intelligent IoT, human-centered technology, and AI systems whose behavior can be inspected and evaluated. The common thread is building across boundaries while keeping the result understandable to the people who use and maintain it. Beyond that, I'm always looking for the next productive, but fun opportunity! If I'm not interested in the work I'm doing, I'll end up looking for the next challenge that excites me.",
     displayOrder: 60,
   },
 ] as const satisfies readonly AboutPanel[];

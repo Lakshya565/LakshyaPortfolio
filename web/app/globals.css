@@ -714,15 +714,30 @@ dd {
  */
 .hero-actions {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(9.5rem, 1fr));
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 0.65rem;
   margin-top: 2rem;
   animation: hero-links-in 0.5s ease-out 1.1s both;
 }
 
+/* Three links: one row when they fit. On a phone the third takes the whole
+   second row, so it never sits beside a hole. */
+.hero-actions > :last-child:nth-child(odd) {
+  grid-column: 1 / -1;
+}
+
+@media (min-width: 30rem) {
+  .hero-actions {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .hero-actions > :last-child:nth-child(odd) {
+    grid-column: auto;
+  }
+}
+
 @media (min-width: 56rem) {
   .hero-actions {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
     max-width: var(--hero-identity-width);
     margin-inline: auto;
   }

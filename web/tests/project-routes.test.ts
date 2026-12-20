@@ -25,6 +25,9 @@ describe("project route queries", () => {
     expect(params.map(({ slug }) => slug)).toEqual([
       "cisco-agentic-runbook-creator",
       "repoframe",
+      "xr-rehab-startup",
+      "nsel-inventory-system",
+      "cuda-gpt2-inference-engine",
       "nucurrent-inventory-system",
       "smartlift-sleeve",
       "quackta",
@@ -70,7 +73,7 @@ describe("project route queries", () => {
     const adjacent = getAdjacentPublishedCaseStudies(portfolioContent, "repoframe");
 
     expect(adjacent.previous?.slug).toBe("cisco-agentic-runbook-creator");
-    expect(adjacent.next?.slug).toBe("nucurrent-inventory-system");
+    expect(adjacent.next?.slug).toBe("xr-rehab-startup");
     expect(getAdjacentPublishedCaseStudies(portfolioContent, "missing")).toEqual({
       previous: null,
       next: null,

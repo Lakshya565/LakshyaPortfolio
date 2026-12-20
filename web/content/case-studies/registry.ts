@@ -25,6 +25,18 @@ const caseStudyRegistry = {
     fileName: "repoframe.mdx",
     load: () => import("./repoframe.mdx"),
   },
+  "xr-rehab-startup": {
+    fileName: "xr-rehab-startup.mdx",
+    load: () => import("./xr-rehab-startup.mdx"),
+  },
+  "nsel-inventory-system": {
+    fileName: "nsel-inventory-system.mdx",
+    load: () => import("./nsel-inventory-system.mdx"),
+  },
+  "cuda-gpt2-inference-engine": {
+    fileName: "cuda-gpt2-inference-engine.mdx",
+    load: () => import("./cuda-gpt2-inference-engine.mdx"),
+  },
   "nucurrent-inventory-system": {
     fileName: "nucurrent-inventory-system.mdx",
     load: () => import("./nucurrent-inventory-system.mdx"),

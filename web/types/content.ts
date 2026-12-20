@@ -1,4 +1,4 @@
-export const socialLinkKinds = ["github", "linkedin", "email", "resume"] as const;
+export const socialLinkKinds = ["github", "linkedin", "email"] as const;
 export type SocialLinkKind = (typeof socialLinkKinds)[number];
 
 type PendingSocialLink = Readonly<{
@@ -66,6 +66,9 @@ export type ProjectAssetKind = (typeof projectAssetKinds)[number];
 export const projectSlugs = [
   "cisco-agentic-runbook-creator",
   "repoframe",
+  "xr-rehab-startup",
+  "nsel-inventory-system",
+  "cuda-gpt2-inference-engine",
   "nucurrent-inventory-system",
   "smartlift-sleeve",
   "quackta",

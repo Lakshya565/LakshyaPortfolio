@@ -1,0 +1,51 @@
+## Overview
+
+The Newmark Structural Engineering Laboratory (NSEL) lends sensors, machining
+parts, and data acquisition units to researchers across campus. Through URSA, an
+undergraduate research program at UIUC, I built a web app that lets the lab manage
+all of it in one place.
+
+## Problem
+
+The lab tracked equipment through a massive Excel sheet and a paid platform called
+Calira. There was no single record of who had an item, and hours were billed to
+research accounts by hand.
+
+<Callout>
+  The lab has to be able to run this after we leave. That shaped everything from using Python on the server to logging every change.
+</Callout>
+
+## One rental, start to finish
+
+A researcher finds an item, books it by the hour on a calendar, and sends a
+request. Lab staff approve it, and the renter returns it with a note on its
+condition. Booked hours then add up by research account. Hours that are already
+taken are blocked, so nothing gets double booked.
+
+## From prototype to real lab
+
+Our first version didn't have a calendar. It came from showing the prototype to our
+mentor, Jordan Ouellet, and learning how rentals really worked. The lab's real data
+also had missing tags and shared barcodes that our fake data never did. I tested
+every change on fake data first, then deployed the app on university hosting behind
+Illinois Login, with nightly backups.
+
+## The team
+
+I worked with Annika Liao, who led images and 3D models, and Anvay Mehd, who worked
+on our Figma wireframes and midpoint presentation.
+
+## Takeaways
+
+What surprised me most is that researchers need more tools than I thought. They
+don't just need equipment that works on their concrete, they also need a way to get
+that equipment in the first place. URSA has research in its name, but my project
+wasn't about doing research myself. It was about supporting the people who do, and I
+think it's really cool that the program makes room for that.
+
+The worst part was deployment. University hosting runs on cPanel, which is old and
+pretty unruly. Most platforms today update your site straight from GitHub, but here
+we wrote our own scripts and have to run one every time we push code.
+
+Next semester, I want to finish out the system. I'm also talking with Jordan about a
+more technical project around simulations or optimizing software the lab uses.

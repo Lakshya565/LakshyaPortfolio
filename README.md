@@ -107,7 +107,7 @@ docs/
 
 The public GitHub, LinkedIn, and email values are configured. The signed-out
 LinkedIn snapshot, supplied profile PDF, public repositories, and current
-RepoFrame source have resolved copy for all ten projects. Any approved media,
+RepoFrame source have resolved copy for all thirteen projects. Any approved media,
 the Cisco omission review, and the assigned Vercel URL
 remain deferred. Release validation prevents placeholder assets from reaching
 a production deployment; the current manifest intentionally omits temporary
